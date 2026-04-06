@@ -1,11 +1,11 @@
-import Header from './components/Header.jsx'
+import Home from './pages/Home/Home.jsx'
 
 import './scss/app.scss'
 
 function App() {
   return (
     <div className="wrapper">
-      <Header />
+      <Home />
     </div>
   )
 }
